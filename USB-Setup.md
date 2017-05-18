@@ -14,6 +14,7 @@ For the purposes of the scripts name the device 'IR_Tools' (this can be changed 
       * linux
       * osx
 
+Folder Use:
 * evidence - This folder to output the results from the scripts that are run
 * scripts - Contains the scripts to gather information from the target system
 * logs - Logs generated from the scripts being run
