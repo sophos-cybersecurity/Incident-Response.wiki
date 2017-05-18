@@ -14,10 +14,10 @@ For the purposes of the scripts name the device 'IR_Tools' (this can be changed 
       * linux
       * osx
 
-evidence - This folder to output the results from the scripts that are run
-scripts - Contains the scripts to gather information from the target system
-logs - Logs generated from the scripts being run
-tools - These folders contain the tools required by the scripts
+* evidence - This folder to output the results from the scripts that are run
+* scripts - Contains the scripts to gather information from the target system
+* logs - Logs generated from the scripts being run
+* tools - These folders contain the tools required by the scripts
 
 Ensure that the device is formatted accordingly:
 * Windows - ExFAT (Allows files greater than 4GB to be written to the drive)
