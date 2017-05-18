@@ -1,4 +1,4 @@
 ## Welcome to the Incident-Response wiki!
 
-* USB Setup
+* [USB Setup](https://github.com/sophos-cybersecurity/Incident-Response/wiki/USB-Setup)
 * Scripts
