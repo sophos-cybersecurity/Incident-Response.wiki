@@ -1,1 +1,1 @@
-## USB Setup
+Below is the method we setup our incident response tool removable device.
