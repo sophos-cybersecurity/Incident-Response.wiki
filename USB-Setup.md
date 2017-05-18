@@ -6,12 +6,16 @@ For the purposes of our scripts we name the device IR_Tools (this can be changed
 
 * IR_Tools
    * evidence
+      * DIRTY
+      * memory-captures
    * scripts
    * logs
    * tools
       * windows
       * linux
       * osx
+
+evidence - We use this folder to output the results from the 
 
 Ensure that the device is formatted accordingly:
 * Windows - ExFAT (Allows files greater than 4GB to be written to the drive)
