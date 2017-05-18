@@ -1,5 +1,7 @@
 Below is an overview of the scripts created and how to use them:
 
+## Memory Acquisition
+
 Memory Acquisition from physical system using the open source pmem acquisition suite from [Rekall](http://www.rekall-forensic.com/docs/Tools/). This will need to be present on the removable for the script to function correctly.
 
 ### mac_pmem_capture.sh:
