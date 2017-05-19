@@ -1,8 +1,10 @@
-Below is the method we setup our incident response tool removable device.
+This is the recommended method to setup the incident response tool removable device.
 
-Its recommended to use a hardware encrypted USB to use as the IR Tools removable device which is attached to the target system. This is to ensure the security of the information gathered from the target system.
+We recommended to use a hardware encrypted USB, for the IR Tools removable device to attach to the target system. This is to ensure the security of the information gathered from the target system.
 
-For the purposes of the scripts name the device 'IR_Tools' (this can be changed to whatever you desire, however, you will need to reflect this in the variables of the scripts). Below is the structure used and is maintained in a zip and extracted to the root of the removable device:
+The scripts expect the device volume to be named 'IR_Tools' (this can be changed to whatever you desire, however, you will need to reflect this in the variables within the scripts). 
+
+This is the structure used and is maintained in a zip, then extracted to the root of the removable device:
 
 * IR_Tools
    * evidence
