@@ -22,6 +22,8 @@ Folder Use:
 * logs - Logs generated from the scripts being run
 * tools - These folders contain the tools required by the scripts
 
+Obtain the open source pmem acquisition suite from [Rekall](http://www.rekall-forensic.com/docs/Tools/). This will need to be present on the removable for the script to function correctly. If you change the location of the tool please update the variable in the script to its correct location.
+
 Ensure that the device is formatted accordingly:
 * Windows - ExFAT (Allows files greater than 4GB to be written to the drive)
 * Mac OSX - HFS+
